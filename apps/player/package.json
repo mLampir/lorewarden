@@ -16,7 +16,7 @@
     "@lorewarden/core": "workspace:*",
     "@lucide/vue": "^1.61.0",
     "vue": "^3.5.44",
-    "vue-i18n": "^11.4.16"
+    "vue-i18n": "^11.4.22"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.10",
